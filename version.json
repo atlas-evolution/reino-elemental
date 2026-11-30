@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "build": 10,
- "notas": "Sistema de casas, cabanas e mansões corrigidos.",
+ "build": 11,
+ "notas": "",
  "executavel": "Reino Elemental.exe",
  "arquivos": [
   {
@@ -210,13 +210,13 @@
   },
   {
    "caminho": "Reino Elemental.exe",
-   "tam": 1378398,
-   "sha": "9fc7ded67d237132affb734544cd77e082daafbbabc181a83998446c83730b13",
+   "tam": 1380718,
+   "sha": "44ae480c8e62afbcd2e7d44ea89b11084bca6e99918776e3ce3ec413819fd6ff",
    "partes": [
     {
      "o": 0,
-     "t": 1378398,
-     "s": "9fc7ded67d237132affb734544cd77e082daafbbabc181a83998446c83730b13"
+     "t": 1380718,
+     "s": "44ae480c8e62afbcd2e7d44ea89b11084bca6e99918776e3ce3ec413819fd6ff"
     }
    ]
   },

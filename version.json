@@ -1,7 +1,7 @@
 {
  "formato": 1,
- "build": 11,
- "notas": "",
+ "build": 12,
+ "notas": "Sistema de carros corrigido.",
  "executavel": "Reino Elemental.exe",
  "arquivos": [
   {
@@ -210,13 +210,13 @@
   },
   {
    "caminho": "Reino Elemental.exe",
-   "tam": 1380718,
-   "sha": "44ae480c8e62afbcd2e7d44ea89b11084bca6e99918776e3ce3ec413819fd6ff",
+   "tam": 1382078,
+   "sha": "906072d4281fb6573ca8eb95fbbb3902ad299984cd15a781ec272675bfb55571",
    "partes": [
     {
      "o": 0,
-     "t": 1380718,
-     "s": "44ae480c8e62afbcd2e7d44ea89b11084bca6e99918776e3ce3ec413819fd6ff"
+     "t": 1382078,
+     "s": "906072d4281fb6573ca8eb95fbbb3902ad299984cd15a781ec272675bfb55571"
     }
    ]
   },
@@ -234,13 +234,13 @@
   },
   {
    "caminho": "sounds.dat",
-   "tam": 1364732379,
-   "sha": "8b3a344f7d8a1ef1ffc060b34004837bfabd14eca83786f11b24cb7f7e59909b",
+   "tam": 1364960892,
+   "sha": "191d97184bd594d76181f176b39710da438c8d53375eb26ee1e3ec0cb83af312",
    "partes": [
     {
      "o": 0,
      "t": 67108864,
-     "s": "18b12d3eca254ac0b1f122d003f8f1a934dcb8bbc37327a505fa7dc2d156460e"
+     "s": "8b7064e776567c98c548e5d8e91eb6f20d638acd55b613bc8b0c6f5b84fc51d0"
     },
     {
      "o": 67108864,
@@ -315,32 +315,32 @@
     {
      "o": 1006632960,
      "t": 67108864,
-     "s": "7f1a741aab5afc3f4e9906a4d5883794d5b8033e0f0d9ae1f34abe7e627d599e"
+     "s": "1c02b0e012091877ee93ebcb9f70b8f03c376f75e18681e7e58d9c8c72a3e835"
     },
     {
      "o": 1073741824,
      "t": 67108864,
-     "s": "2744dac60b94027bf345e7621aaee62b0449565b76cbaa74b3b5634381dafdb7"
+     "s": "0c456e1489bf55f81be670051f010d07fa425cf78a26178dae92921c9332e483"
     },
     {
      "o": 1140850688,
      "t": 67108864,
-     "s": "0c6ab7f6d6bed27f7b0c9de79e251f3a861f7c7d240d830f690feebd090b0a63"
+     "s": "de09f558eb7d28fc8b3271dca9273de783631dc0372789b1e0a120770fb1b933"
     },
     {
      "o": 1207959552,
      "t": 67108864,
-     "s": "4c3b5652c23cf1171e05933a4dbbdda549dafd09bb861f5bea360bdcdcc39f8c"
+     "s": "978dc2992646f52de231ee6379c25c91c2ae8b416ea9d9417615257c40c06632"
     },
     {
      "o": 1275068416,
      "t": 67108864,
-     "s": "e1779c2adbf54337fffc6f615a875ed41c996dbae9fd372d7e83324986e12554"
+     "s": "773495e3216628fccfd6db07d4bb81ec720839248b461024da8b1bc062ab1b04"
     },
     {
      "o": 1342177280,
-     "t": 22555099,
-     "s": "3628b57bc480d017a8fb79708fc7109d24fd12ddbdbc7ca9ed7cabd86d2c98cd"
+     "t": 22783612,
+     "s": "26bb3fbbed2fbd34b233d75cdc5986f272ff27da5a0424a977202604514ff3dd"
     }
    ]
   }
